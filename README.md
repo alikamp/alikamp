@@ -1,8 +1,7 @@
 # Alika Parks
 
-I build open tools and methods for hard problems in scientific computing.
 
-🌵 **[Phoenix 2026](https://hapaart.com/phoenix)**: I'm presenting in person at IEEE BigData 2026 in Phoenix (Dec 14–17). The paper, the work behind it, the conference details and how to support the trip are all in one place. Contribute venmo- alika-p (2128 if it asks for 4 digits) Businesses may send an email to alikamp@gmail.com and I can invoice a sponsorship.
+🌵 **[Phoenix 2026]- It was a great trip to Phoenix and meeting everyone!
 
 - **[conserved-field-compression](https://github.com/alikamp/conserved-field-compression)**: a closed-form layer that makes mass and energy exact after lossy compression. On NYX cosmology data at 1,304× compression, energy drift drops from 3.1×10⁻³ to 2.3×10⁻¹², nine orders of magnitude. Paper accepted at IWBDR-6, IEEE BigData 2026.
 - **[Parks Node Ejection Protocol](https://github.com/alikamp/Parks-Node-Ejection-Protocol)**: one geometric scalar, H = σ²/(1+σ²), predicts ejection timing and identity in chaotic 3- and 4-body systems, cutting compute by ~99% versus brute force.
